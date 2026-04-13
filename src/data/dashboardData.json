@@ -1,0 +1,82 @@
+{
+  "announcements": [
+    {
+      "id": 1,
+      "image": "/image/images.jpg",
+      "title": "Admin logica test 1",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry."
+    },
+    {
+      "id": 2,
+      "image": "/image/images.jpg",
+      "title": "Admin logica test 2",
+      "description": "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 3,
+      "image": "/image/images.jpg",
+      "title": "Admin logica test 3",
+      "description": "Standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 4,
+      "image": "/image/images.jpg",
+      "title": "Admin logica test 4",
+      "description": "Lorem ipsum is simply dummy text."
+    },
+    {
+      "id": 5,
+      "image": "/image/images.jpg",
+      "title": "Admin logica test 5",
+      "description": "This card is now accessible by scrolling down."
+    },
+    {
+      "id": 6,
+      "image": "/image/images.jpg",
+      "title": "Admin logica test 6",
+      "description": "Keep scrolling to see more content."
+    }
+  ],
+  "leaderboard": [
+    {
+      "id": 1,
+      "rank": 1,
+      "name": "Giulia Verdini",
+      "score": 2980,
+      "stars": 5,
+      "isWinner": true,
+      "avatarColor": "#3B82F6",
+      "avatarIcon": "crown"
+    },
+    {
+      "id": 2,
+      "rank": 2,
+      "name": "Giulia Verdini",
+      "score": 2721,
+      "stars": 4,
+      "isWinner": false,
+      "avatarColor": "#96A7FF",
+      "borderColor": "#000000"
+    },
+    {
+      "id": 3,
+      "rank": 3,
+      "name": "Giulia Verdini",
+      "score": 2579,
+      "stars": 3,
+      "isWinner": false,
+      "avatarColor": "#96A7FF",
+      "borderColor": "#F19C69"
+    },
+    {
+      "id": 4,
+      "rank": 4,
+      "name": "Giulia Verdini",
+      "score": 2579,
+      "stars": 3,
+      "isWinner": false,
+      "avatarColor": "#96A7FF",
+      "borderColor": "#F19C69"
+    }
+  ]
+}
